@@ -1,0 +1,109 @@
+/* --- Global Styles --- */
+body {
+    background-color: #F8F5F2; /* blanc cassé élégant */
+    color: #1A1A1A;
+    font-family: "Itim", cursive;
+    font-size: 17px;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* --- Typography --- */
+h1 {
+    color: #8B0000; /* rouge profond type Cartier */
+    font-family: "PT Serif", serif;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #C6A15B; /* doré */
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+p {
+    line-height: 1.6;
+    margin: 15px 0;
+}
+
+a {
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+/* --- Container & Layout --- */
+.container {
+    width: 700px;
+    margin: 40px auto;
+}
+
+/* Responsive Design */
+@media (max-width: 760px) {
+    .container { width: 90%; }
+}
+
+/* --- Cards --- */
+.card-white {
+    background-color: #FFFFFF;
+    padding: 40px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.08);
+    border-radius: 15px;
+    margin: 30px 0;
+    text-align: center;
+}
+
+/* Accents luxe */
+.card-white:nth-of-type(2) { border-top: 6px solid #C6A15B; } /* doré */
+.card-white:nth-of-type(3) { border-top: 6px solid #8B0000; } /* rouge */
+.card-white:nth-of-type(4) { border-top: 6px solid #000000; } /* noir */
+
+/* --- Profile Image --- */
+.img-circle {
+  display: block;
+  margin: 20px auto;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #C6A15B; /* contour doré */
+}
+
+/* --- Button --- */
+.btn-pink {
+    background-color: #8B0000; /* rouge luxe */
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    display: inline-block;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.btn-pink:hover {
+    background-color: #C6A15B; /* doré au hover */
+    color: white;
+    transform: scale(1.05);
+}
+
+/* --- Social Icons --- */
+.list-inline {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.list-inline i {
+    font-size: 40px;
+    color: #999999;
+    transition: color 0.3s;
+}
+
+.list-inline i:hover {
+    color: #8B0000;
+}
